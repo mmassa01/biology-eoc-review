@@ -1,0 +1,62 @@
+.practice-shell { max-width: 66rem; padding-block: clamp(1.5rem,5vw,3rem); min-height: 65vh; }
+.practice-heading { margin-bottom: 1.25rem; }
+.practice-heading h1 { font-size: clamp(2rem,5.2vw,3.25rem); line-height: 1.06; margin: 0 0 .65rem; max-width: 21ch; }
+.practice-heading p { max-width: 68ch; }
+.practice-forms { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; align-items: stretch; }
+.practice-card { background: #e3f4e9; border-color: #9fc7ac; display: flex; flex-direction: column; align-items: flex-start; }
+.practice-card + .practice-card { background: #f3ecfc; border-color: #c9bbdf; }
+.practice-card p { margin-top: 0; }
+.practice-card a { margin-top: auto; }
+.practice-note { font-weight: 700; color: #21574d; font-size: .9rem; }
+.practice-information { margin-top: .75rem; }
+.practice-bar { margin-bottom: 1rem; }
+.practice-question { max-width: 54rem; }
+.practice-question form { margin-top: 1.25rem; }
+.practice-question fieldset { border: 0; padding: 0; margin: 0 0 1.25rem; min-width: 0; }
+.practice-question legend { font-size: clamp(1.05rem,2vw,1.27rem); font-weight: 750; margin-bottom: .8rem; }
+.practice-options { display: grid; gap: .5rem; }
+.practice-options label { display: grid; grid-template-columns: 1.2rem 1fr; gap: .7rem; align-items: start; padding: .7rem .8rem; min-height: 44px; border: 1px solid var(--border,#b8c8be); background: #fff; border-radius: .55rem; cursor: pointer; }
+.practice-options label:has(input:checked) { border-color: #317461; background: #e5f3e9; }
+.practice-options input { width: 1rem; height: 1rem; margin: .22rem 0; accent-color: #26694a; }
+.practice-select { display: grid; gap: .55rem; margin-bottom: 1.15rem; }
+.practice-select label { font-weight: 750; }
+.practice-select select { max-width: 100%; width: 100%; min-height: 44px; }
+.practice-message:empty { display: none; }
+.practice-data { margin-block: 1rem; }
+.practice-chart { margin: 1.15rem 0 .65rem; padding: 1rem; border: 1px solid #b8c7c2; border-radius: .65rem; background: #f2f8f5; }
+.practice-chart figcaption { font-weight: 750; margin-bottom: .65rem; }
+.practice-chart svg { display: block; width: 100%; max-width: 32rem; height: auto; }
+.practice-bars { display: grid; gap: .55rem; }
+.practice-chart-row { display: grid; grid-template-columns: minmax(6rem,1fr) 2.2fr 2.25rem; gap: .55rem; align-items: center; font-size: .92rem; }
+.practice-chart-row .track { min-height: .76rem; background: #dce9e2; border-radius: .15rem; }
+.practice-chart-row .mark-value { width: var(--length); height: .76rem; display: block; border-radius: .15rem; background: #397f6b; }
+.practice-actions { margin-block: 1rem; }
+.practice-review-grid { list-style: none; display: grid; padding: 0; gap: .4rem; grid-template-columns: repeat(auto-fit,minmax(8rem,1fr)); }
+.practice-review-grid a { width: 100%; text-align: left; }
+.report-summary table { width: 100%; min-width: 0; font-size: .94rem; }
+.report-summary li { margin-bottom: .4rem; }
+.practice-review-item { margin: .55rem 0; }
+.practice-review-item summary { cursor: pointer; font-weight: 750; }
+.practice-review-item[data-missed] { border-inline-start: 4px solid #be7a2e; }
+.practice-review-item h3 { font-size: 1rem; margin-block: 1rem .4rem; }
+.practice-review-item p { margin-block: .45rem; }
+.between-cards { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.between-audio { margin-top: .9rem; }
+.between-audio audio { display: block; max-width: 100%; margin-top: .45rem; }
+.between-writing { white-space: pre-wrap; overflow-wrap: anywhere; }
+#between-answer { display: block; width: 100%; margin: .45rem 0 .85rem; }
+.between-check .eoc-next { margin-top: .75rem; }
+@media (max-width: 810px) {
+  .between-cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 640px) {
+  .practice-forms { grid-template-columns: 1fr; gap: .2rem; }
+  .practice-shell { width: min(100% - 1.65rem,66rem); }
+  .practice-chart-row { grid-template-columns: minmax(6rem,1fr) 1fr 2rem; }
+}
+@media print {
+  .practice-shell { width: 100%; max-width: none; padding: 0; }
+  .masthead, .footer, .practice-actions, .skip { display: none; }
+  .report-summary { display: block; }
+  .practice-answer-review details { break-inside: avoid; }
+}

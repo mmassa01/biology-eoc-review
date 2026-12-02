@@ -1,0 +1,8 @@
+{
+  "setup": "Start with a question you can test at this bench. Set the salt concentration and soak time for each cup. Decide how to select your tissue pieces. Each cup gets three pieces. Think about which cup will give you a reference and what your measurements need to show.",
+  "weigh": "Start with an empty pan and zero the balance. Record a starting mass for each labeled piece. Keep those readings in the notebook. Later, you will compare each piece with its own starting mass.",
+  "soak": "The labels tell you which pieces belong in each cup. Start the soak, then move the virtual clock forward. Watch when each group comes out. If they come out at different times, keep that in mind as you compare the groups.",
+  "reweigh": "Blot the pieces the same way before weighing them again. Liquid clinging to the surface can add mass. Use the sample labels to match each final reading to its starting reading.",
+  "results": "Start with the group means. Compare each group with the fresh water reference. Then check whether the three pieces in the group show a similar pattern. Select a group to connect its graph bar to the balance and cell model. Ask what the mass change suggests about water movement under these test conditions.",
+  "revise": "Check the trial notes before you explain the results. Did another condition change along with the salt? If a reading is missing, the preset cannot give you an outcome for that group. Use your notes to revise the setup, then run another trial."
+}

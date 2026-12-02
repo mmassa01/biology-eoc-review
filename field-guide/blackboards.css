@@ -1,0 +1,31 @@
+.biology-blackboard{--bb-text:#edf8f0;--bb-mint:#c9f4d4;--bb-teal:#a9edee;--bb-gold:#ffe69e;margin:1rem 0;max-width:100%;color:var(--bb-text);border:1px solid #416f64;border-radius:11px;background:#122e29;overflow:hidden}
+.biology-blackboard>summary{padding:.75rem .95rem;background:#20463c;color:#f1fce9;font-weight:820;cursor:pointer}
+.bio-board-surface{padding:clamp(.78rem,2.5vw,1.1rem);background:radial-gradient(ellipse at 32% 8%,#2a5c4c6b,transparent 76%),repeating-linear-gradient(0deg,#ffffff04 0 1px,transparent 1px 22px)}
+.bio-board-surface h3{font-family:Georgia,serif;font-size:clamp(1.35rem,4.4vw,1.85rem);line-height:1.15;color:var(--bb-gold);margin:0 0 .8rem}
+.bio-board-steps,.bio-board-data{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:.65rem 0}
+.bio-board-steps button{display:flex;gap:.5rem;align-items:baseline;text-align:left;width:100%;min-height:46px;padding:.52rem .55rem;color:var(--bb-text);border:1px dashed #8cc9b5;border-radius:7px;background:#23473e;font:inherit;font-weight:680;margin:0}
+.bio-board-steps button span{color:var(--bb-teal);flex:none;font-weight:850}
+.bio-board-steps button[aria-pressed=true]{background:#d9f4b7;color:#16352b;border-style:solid}.bio-board-steps button[aria-pressed=true] span{color:#23573f}
+.bio-board-detail,.bio-board-data>div{border-radius:7px;border:1px solid #8cc9b572;padding:.55rem .72rem;background:#112c26}
+.bio-board-detail strong,.bio-board-data dt{color:var(--bb-teal);font-weight:780}
+.bio-board-detail p,.bio-board-data dd{margin:.22rem 0 .1rem}.bio-board-data dd{font-weight:710}
+.bio-board-clue{padding-inline-start:.63rem;border-inline-start:3px solid #a5e2b8;margin:.55rem 0!important;color:var(--bb-text)}
+.bio-board-question{color:var(--bb-gold);font-weight:740;margin:.75rem 0 .45rem}
+.bio-board-voice{border-top:1px dashed #a6ceb587;padding-top:.47rem;margin:.75rem 0 .08rem}
+.bio-board-voice summary{font-weight:700;color:var(--bb-mint)}.bio-board-voice audio{max-width:100%;color-scheme:light}
+.biology-blackboard :is(button,summary):focus-visible{outline:3px solid #fff3b2;outline-offset:2px}
+.biology-blackboard [hidden]{display:none!important}.biology-blackboard p{color:inherit}
+.bio-board-drawing{display:grid;grid-template-columns:minmax(105px,1fr) minmax(115px,1.3fr);gap:.52rem;margin:.7rem 0;align-items:center}
+.bio-board-cell{min-height:5.25rem;border:3px solid #bfe8aa;border-radius:21%;display:grid;place-items:center;padding:.42rem;background:#153c35}
+.bio-board-contents{display:grid;place-items:center;border:2px solid #92d8f1;border-radius:23%;font-size:.78rem;min-height:3rem;text-align:center;width:66%;color:#e5f5ff;background:#295468}
+.is-balanced .bio-board-contents{width:87%}.bio-board-rates{display:grid;gap:.3rem;font-size:.9rem}.bio-board-rates span{color:#eaf8ed}.bio-board-rates b{color:var(--bb-teal);display:inline-block;min-width:3.2rem}.bio-board-rates .flow-out b{font-size:1.15rem}.is-balanced .bio-board-rates b{font-size:1rem}
+.bio-board-drawing figcaption{grid-column:1/-1;color:#cae0d4;font-size:.86rem}
+.bio-board-alleles{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:.62rem 0}.bio-board-alleles span{padding:.34rem .5rem;background:#22463e;border:1px solid #76ae95;border-radius:.4rem;font-weight:650}.bio-board-alleles span:last-child{background:#32543b}
+@media(max-width:620px){.bio-board-steps,.bio-board-data{grid-template-columns:1fr}}
+@media print{.biology-blackboard,.bio-board-surface,.biology-blackboard>summary,.bio-board-detail,.bio-board-data>div{background:#fff;color:#182b24}.biology-blackboard :is(h3,strong,dt,summary,.bio-board-question){color:#182b24}.biology-blackboard audio{display:none}}
+
+
+.bio-board-flow{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin:.9rem 0;padding:0}
+.bio-board-flow li{position:relative;display:grid;place-items:center;min-height:3.3rem;padding:.34rem .36rem;text-align:center;border:1px solid #8cc9b5;border-radius:.45rem;color:var(--bb-mint);font-size:clamp(.77rem,2.8vw,.92rem);line-height:1.2;font-weight:750;background:#183730;overflow-wrap:anywhere}
+.bio-board-flow li:nth-child(2){color:var(--bb-teal)}.bio-board-flow li:nth-child(3){color:var(--bb-gold);border-color:#e1cb86}
+.bio-board-flow li:not(:last-child)::after{content:"→";position:absolute;left:100%;width:1.2rem;text-align:center;color:#b7e5d6}

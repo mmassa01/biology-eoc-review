@@ -1,0 +1,17 @@
+.student-review { width: min(42rem, calc(100% - 2rem)); max-height: 85vh; overflow: auto; padding: 1.25rem; color: #17302a; background: #fffdf8; border: 1px solid #a4b7ad; border-radius: 12px; }
+.student-review::backdrop { background: rgba(15,35,30,.62); }
+.student-review table { width: 100%; border-collapse: collapse; }
+.student-review th, .student-review td { padding: .4rem; border-bottom: 1px solid #cbd8ce; text-align: left; }
+.student-review img { max-width: 100%; height: auto; }
+.student-review form { margin-bottom: .75rem; }
+.student-review video { width: 100%; }
+.student-review details { margin-block: .75rem; }
+.student-review p { margin-block: .75rem; }
+.student-review h2 { margin: 0 0 .75rem; }
+button.student-review-link { font: inherit; border: 0; padding: .2rem; background: transparent; color: inherit; text-decoration: underline; cursor: pointer; }
+.media-status { display: block; font-size: .9rem; margin-block: .25rem; }
+.media-status[hidden], .media-play[hidden], .pending-audio { display: none !important; }
+
+.media-duration { display: block; margin: .3rem 0 .65rem; font-size: .875rem; }
+.media-duration[hidden], .eoc-next[hidden] { display: none; }
+.eoc-part + .eoc-part { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid currentColor; }

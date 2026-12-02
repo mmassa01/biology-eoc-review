@@ -1,0 +1,97 @@
+.pea-workspace {max-width:76rem;margin:auto;padding:clamp(1rem,3vw,2rem)}
+#pea-lesson h1 {margin-bottom:1rem}
+.pea-directions {background:#e9f2e6;border:1px solid #b9cfb9;border-radius:.75rem;padding:.7rem .9rem;margin:.85rem 0 1rem}
+.pea-directions p {margin:0 0 .4rem}
+.pea-directions div {display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem}
+.pea-directions audio {width:min(100%,19rem);height:42px}
+.pea-directions label {display:flex;align-items:center;gap:.35rem;font-size:.9rem;min-height:40px}
+.pea-teaching-step {font-weight:700;color:#325c46;margin:-.45rem 0 1rem}
+.pea-allele-trace {display:flex;gap:.65rem;flex-wrap:wrap;margin:1rem 0}
+.pea-allele-trace div {display:grid;grid-template-columns:1.35rem 1fr;gap:.4rem;align-items:center;background:#e4efcf;border-radius:.5rem;padding:.6rem .7rem;font-weight:650}
+.pea-allele-trace b {font-size:1.35rem}
+.pea-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.pea-film-lesson {max-width:64rem;margin-inline:auto}
+.pea-film-area {margin-bottom:1.25rem}
+.pea-film-area video {max-height:68vh;object-fit:contain}
+.pea-film-actions [data-action="start-film"] {min-height:44px}
+.pea-film-actions {display:flex;align-items:flex-start;gap:.6rem 1rem;flex-wrap:wrap;padding:.65rem 0 0}
+.pea-film-area[data-started] [data-action="start-film"] {display:none}
+.pea-reading-path {max-width:43rem}
+.pea-reading-path summary {padding:.45rem 0;color:#235442;font-weight:700;cursor:pointer}
+.pea-feature {background:#17392e;color:#f4f1d3;border-radius:.85rem;overflow:hidden}
+.pea-feature video {width:100%;aspect-ratio:16/9;display:block;background:#132a23}
+.pea-film-label {display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem .8rem;padding:.55rem .9rem;font-size:.88rem}
+.pea-film-label a {color:inherit}
+.pea-next {margin:.65rem 0;color:#3c574a}
+.pea-card {min-width:0;background:#fff;padding:clamp(.9rem,3vw,1.55rem);border:1px solid var(--line);border-radius:.85rem}
+.pea-card h2 {font-size:1.25rem;margin-bottom:.65rem}
+.pea-reading {max-width:51rem}
+.pea-choices {padding:0;border:0;min-width:0;margin:.7rem 0 .9rem}
+.pea-choices legend {padding:0;margin:0 0 .3rem;font-weight:750}
+.pea-choices label {display:flex;gap:.55rem;align-items:flex-start;min-height:44px;padding:.57rem;margin:.28rem 0;border:1px solid var(--line);border-radius:.45rem;cursor:pointer}
+.pea-choices input {flex:none;margin:.26rem 0 0}
+.pea-choices label:has(input:checked) {background:#e9f3e7;border-color:#507459}
+.pea-voice {margin-top:.75rem}
+.pea-voice audio {display:block;width:min(100%,19rem);margin:.4rem 0}
+.pea-card summary {cursor:pointer;color:#235442;font-weight:700;padding:.35rem 0}
+.pea-feedback {padding:.65rem .8rem;background:#eef2dc;border-inline-start:.25rem solid #697b33;border-radius:.25rem;margin:.8rem 0}
+.pea-feedback p:last-child {margin-bottom:0}
+.pea-feedback ul {padding-left:1.1rem}
+.pea-procedure {padding-left:1.15rem}
+.pea-select {display:flex;gap:.6rem;align-items:center;margin:.65rem 0 .9rem;flex-wrap:wrap;font-weight:650}
+.pea-select select {min-height:44px;max-width:100%;padding:.25rem;border:1px solid var(--line);border-radius:.35rem;background:#fff;color:var(--ink)}
+.pea-table-scroll {overflow:auto;margin:.6rem 0 1rem}
+.pea-card table {width:100%;text-align:left;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.pea-card caption {text-align:left;font-weight:700;padding-bottom:.4rem}
+.pea-card th,.pea-card td {padding:.42rem;border-bottom:1px solid var(--line)}
+.pea-square td.yellow {background:#f8e6aa}
+.pea-square td.green {background:#dbe9b7}
+.pea-square td small {display:block}
+.pea-tray {display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.46rem;padding:clamp(.6rem,3vw,1.15rem);max-width:29rem;background:#233e34;border:4px solid #587263;border-radius:.85rem;margin:.5rem 0 1rem}
+.pea-seed {display:block;aspect-ratio:1;border-radius:50% 45% 48% 52%;transform:rotate(var(--turn));box-shadow:1px 3px 4px #14211a;background:radial-gradient(circle at 35% 28%,#fff1ac,#d5a647 69%,#715225);animation:pea-appear .22s both}
+.pea-seed.green {background:radial-gradient(circle at 35% 28%,#cadb83,#7b9a43 70%,#3b5721)}
+.pea-seed:nth-child(2n) {animation-delay:.09s}
+@keyframes pea-appear {from{opacity:.1;scale:.85} to{opacity:1;scale:1}}
+.pea-writing textarea,.pea-reading textarea {display:block;padding:.65rem;border:1px solid #829487;border-radius:.4rem;margin:.3rem 0 .65rem;resize:vertical}
+.pea-writing form > a + br + button {margin-top:.65rem}
+.pea-quote {border-inline-start:.25rem solid #a87b27;padding:.55rem .65rem;background:#fff4d1}
+.pea-source {border-top:1px solid var(--line);padding-top:.55rem}
+.pea-source > a {display:block;margin:.65rem 0 0}
+.pea-passage-note {background:#eef3e8;border-radius:.5rem;padding:.75rem .9rem;margin-top:1.25rem}
+.pea-passage-note ol {padding-left:1.35rem;margin-bottom:0}
+.pea-actions {display:flex;gap:.5rem;flex-wrap:wrap;margin:.75rem 0}
+.pea-chain {display:flex;gap:.55rem;flex-wrap:wrap;margin:.65rem 0}
+.pea-chain span {background:#e9f2dd;padding:.6rem .8rem;border-radius:.45rem;font-weight:700}
+.pea-recap {margin:.5rem 0 1rem}
+.pea-recap[open] .pea-chain span {animation:pea-appear .3s both}
+.pea-recap[open] .pea-chain span:nth-child(2) {animation-delay:.15s}
+.pea-recap[open] .pea-chain span:nth-child(3) {animation-delay:.3s}
+@media(max-width:760px){.pea-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.pea-seed,.pea-recap[open] .pea-chain span{animation:none}}
+
+.pea-seed-evidence {
+  margin: .85rem 0; padding: clamp(.8rem,3vw,1.15rem);
+  background: #f5f7ef; border: 1px solid #a2b58c; border-radius: .7rem;
+}
+.pea-seed-evidence h3 {margin: 0 0 .65rem; color: #26442f; font-size: 1.1rem}
+.pea-seed-evidence-visuals {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap: .65rem;
+}
+.pea-seed-evidence figure {margin:0; min-width:0}
+.pea-seed-evidence figure img {display:block; width:100%; height:auto; border-radius:.5rem; background:#253d32}
+.pea-seed-evidence figcaption {margin-top:.3rem; line-height:1.45; color:#344c3a; font-size:.91rem}
+.pea-seed-evidence .pea-tray {margin:0; max-width:none}
+.pea-seed--highlighted {outline: 2px solid #fff; outline-offset: 2px}
+.pea-seed-evidence-parents {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.45rem;
+  list-style:none; padding:0; margin:.85rem 0 .55rem;
+}
+.pea-seed-evidence-parents li {
+  display:grid; grid-template-rows:1fr auto; gap:.3rem; justify-items:center;
+  text-align:center; padding:.5rem .24rem;
+  border:1px solid #b4c99d; border-radius:.5rem; background:#e9f1dd; color:#243a24;
+  font-size:.88rem;
+}
+.pea-seed-evidence-parents b {display:grid; place-items:center; background:#365936;color:#fff; min-width:1.55rem; height:1.55rem; border-radius:.35rem}
+.pea-seed-evidence-result {margin:.35rem 0 0; color:#263b27}
+.pea-seed-evidence-result > b:first-child {display:inline-block; background:#365936; color:#fff; border-radius:.35rem; padding:.1rem .35rem; margin-right:.25rem}

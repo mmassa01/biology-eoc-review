@@ -1,0 +1,175 @@
+{
+  "status": "draft original practice",
+  "forms": [
+    "A",
+    "B"
+  ],
+  "items": [
+    {
+      "id": "a-model",
+      "form": "A",
+      "standard": "SB1d",
+      "skill": "mechanism",
+      "responseType": "linked-select",
+      "stimulus": {
+        "leftSoluteUnits": 2,
+        "rightSoluteUnits": 6,
+        "equalStartingVolume": true,
+        "membrane": "water permeable; solute impermeable",
+        "condition": "initial net movement; pressure difference negligible"
+      },
+      "prompt": "Choose the initial net direction of water and the more concentrated side.",
+      "options": [
+        "Left and left",
+        "Right and right",
+        "Right and left",
+        "No movement and equal"
+      ],
+      "key": 1,
+      "rationale": "Water crosses both ways, with initial net movement toward the more concentrated right side in this model.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2
+    },
+    {
+      "id": "a-evidence",
+      "form": "A",
+      "standard": "SB1d",
+      "skill": "evidence",
+      "responseType": "single-select",
+      "stimulus": {
+        "initialMass": 4.0,
+        "finalMass": 3.68,
+        "units": "g",
+        "blotting": "standardized"
+      },
+      "prompt": "Which claim is best supported?",
+      "options": [
+        "The sample gained water.",
+        "The sample lost mass, consistent with net water loss.",
+        "The result proves salt entered every cell.",
+        "The result identifies all causes of plant wilting."
+      ],
+      "key": 1,
+      "rationale": "The mass decrease is indirect evidence consistent with water loss. It cannot establish every underlying process or all field causes.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2
+    },
+    {
+      "id": "a-design",
+      "form": "A",
+      "standard": "SB1d",
+      "skill": "investigation",
+      "responseType": "single-select",
+      "stimulus": {
+        "question": "Effect of concentration on mass change",
+        "available": "matched tissue samples and several solutions"
+      },
+      "prompt": "Which plan best addresses the question?",
+      "options": [
+        "Use different species and soaking times at each concentration.",
+        "Use matched samples, equal times and volumes, vary concentration, and repeat each treatment.",
+        "Repeat one concentration with a different species each time.",
+        "Use one sample per treatment and change both temperature and concentration."
+      ],
+      "key": 1,
+      "rationale": "A controlled comparison varies concentration while matching other conditions and uses replication.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2
+    },
+    {
+      "id": "a-function",
+      "form": "A",
+      "standard": "SB1d",
+      "skill": "homeostasis",
+      "responseType": "claim-evidence-reasoning-with-citation",
+      "prompt": "Build an explanation of how the observed mass loss could affect support in this plant tissue. Cite the sentence that directly connects water loss to cell pressure.",
+      "rationale": "Use the four-component authored rubric in the referenced task. The exit item earns one point when every component is correct.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2,
+      "taskReference": "text-evidence.json#support-a-v1"
+    },
+    {
+      "id": "b-model",
+      "form": "B",
+      "standard": "SB1d",
+      "skill": "mechanism",
+      "responseType": "linked-select",
+      "stimulus": {
+        "leftSoluteUnits": 7,
+        "rightSoluteUnits": 3,
+        "equalStartingVolume": true,
+        "membrane": "water permeable; solute impermeable",
+        "condition": "initial net movement; pressure difference negligible"
+      },
+      "prompt": "Choose the initial net direction of water and the more concentrated side.",
+      "options": [
+        "Left and left",
+        "Right and right",
+        "Left and right",
+        "Water stops and concentrations match"
+      ],
+      "key": 0,
+      "rationale": "The initially more concentrated left compartment receives net water movement under the stated conditions.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2
+    },
+    {
+      "id": "b-evidence",
+      "form": "B",
+      "standard": "SB1d",
+      "skill": "evidence",
+      "responseType": "single-select",
+      "stimulus": {
+        "initialMass": 6.0,
+        "finalMass": 6.0,
+        "units": "g",
+        "conditions": "stable; measurement precision sufficient for this question"
+      },
+      "prompt": "Which explanation is consistent with the unchanged mass?",
+      "options": [
+        "All molecules stopped.",
+        "Water may still cross both ways with approximately balanced movement.",
+        "Water enters continuously with none leaving.",
+        "There cannot be any dissolved solute."
+      ],
+      "key": 1,
+      "rationale": "Unchanged measured mass is consistent with no detectable net water movement; it does not imply molecules stop.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2
+    },
+    {
+      "id": "b-design",
+      "form": "B",
+      "standard": "SB1d",
+      "skill": "investigation",
+      "responseType": "single-select",
+      "stimulus": {
+        "plan": "Three concentrations with matched tissue; each treatment lasts 20 minutes",
+        "modelValidatedDuration": 30
+      },
+      "prompt": "How should you evaluate the soaking time?",
+      "options": [
+        "It is a time confound because the teacher used 30 minutes.",
+        "It is controlled across groups, but the preset 30-minute model cannot predict 20-minute outcomes.",
+        "It proves concentration cannot matter.",
+        "It removes the need for a comparison treatment."
+      ],
+      "key": 1,
+      "rationale": "Equal time across conditions controls that variable. A model validated at another duration needs further support.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2
+    },
+    {
+      "id": "b-function",
+      "form": "B",
+      "standard": "SB1d",
+      "skill": "homeostasis",
+      "responseType": "claim-evidence-reasoning-with-citation",
+      "prompt": "Build an explanation of how the observed mass loss could affect support in this plant tissue. Cite the sentence that directly connects water loss to cell pressure.",
+      "rationale": "Use the four-component authored rubric in the referenced task. The exit item earns one point when every component is correct.",
+      "reviewStatus": "original draft awaiting teacher review",
+      "proposedDOK": 2,
+      "taskReference": "text-evidence.json#support-b-v1"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+.eoc-section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  padding: clamp(.85rem, 4vw, 1.6rem);
+}
+.eoc-read-aloud { margin-bottom: .85rem; }
+.eoc-read-aloud summary { cursor: pointer; font-weight: 700; }
+.eoc-read-aloud audio { width: min(100%, 24rem); margin-top: .6rem; }
+.eoc-notebook { max-width: 100%; overflow-x: auto; padding: .1rem; }
+.eoc-notebook table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.eoc-notebook caption { text-align: left; font-weight: 750; padding: .2rem 0 .55rem; }
+.eoc-notebook :is(th,td) { text-align: left; border-bottom: 1px solid var(--line); padding: .45rem .3rem; }
+.eoc-notebook thead { background: #e1f0e7; }
+.eoc-question fieldset { min-width: 0; border: 1px solid var(--line); border-radius: .5rem; margin: .6rem 0; padding: .5rem .65rem; }
+.eoc-question legend { padding: 0 .25rem; font-weight: 750; }
+.eoc-question label { display: flex; align-items: flex-start; gap: .55rem; padding: .45rem .2rem; cursor: pointer; }
+.eoc-question input { min-width: 1rem; flex-shrink: 0; margin-top: .25rem; }
+.eoc-question .feedback, .eoc-next:not(:empty) { margin-top: .65rem; }
+.eoc-question .feedback { padding: .6rem; background: #eff6f1; border-radius: .4rem; }
+.eoc-report-links { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }

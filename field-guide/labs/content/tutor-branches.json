@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "branches": [
+    {"id":"wrong_water_direction","cue":"Compare the dissolved solute concentrations on the two sides.","hint":"In this model, the membrane lets water cross and keeps solute on each side. Which side is more concentrated?","worked":"More water crosses toward the more concentrated side under these conditions. Individual molecules still move both ways.","next":"Use a fresh model with the concentrations reversed."},
+    {"id":"water_stops","cue":"Watch the water particles even after the amounts stay steady.","hint":"The amounts can stay steady when movement in each direction balances.","worked":"No net movement means equal rates in the two directions. Water does not stop crossing.","next":"Choose the explanation for a new sample with unchanged mass."},
+    {"id":"mass_evidence","cue":"Look at the before and after measurements.","hint":"A final mass below its starting mass is a loss.","worked":"Five point zero zero grams to four point five five grams is a loss of zero point four five grams.","next":"Identify loss in a fresh data table."},
+    {"id":"confounded_design","cue":"Which conditions changed between your samples?","hint":"If salt and time both changed, either could contribute to the result.","worked":"Keep time and the matched tissue conditions comparable, and vary salt concentration.","next":"Revise your design and run a new trial."}
+  ]
+}

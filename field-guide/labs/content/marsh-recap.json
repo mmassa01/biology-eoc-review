@@ -1,0 +1,55 @@
+{
+  "duration": 71.28,
+  "segments": [
+    {
+      "id": "field",
+      "text": "Remember the grass at the creek bank? The mud around its roots was wet, but the leaves still drooped. That's the mystery we started with. Could salt in the water help explain it?",
+      "speaker": "Heart",
+      "voice": "af_heart",
+      "engine": "Voicebox Kokoro",
+      "generation": "c7d4a1ac-3506-4ec2-b0c6-12105ef1c7b6",
+      "start": 0.0,
+      "end": 10.33
+    },
+    {
+      "id": "cell",
+      "text": "Watch the arrows. The water outside the cell is saltier, so more water leaves than goes back in. That's osmosis. The vacuole shrinks. The wall stays put, but the pressure inside drops. We call that pressure turgor. With less of it, the leaf can droop.",
+      "speaker": "Heart",
+      "voice": "af_heart",
+      "engine": "Voicebox Kokoro",
+      "generation": "d7be0dce-1cf5-44e8-8c50-963a29e59e17",
+      "start": 10.33,
+      "end": 26.48
+    },
+    {
+      "id": "bench",
+      "text": "Now look at the scale. Both samples started at five grams. The one in fresh water got heavier. The saltier sample fell to four point five five grams. The scale didn't show water moving. It gave us a clue: the tissue got lighter.",
+      "speaker": "Heart",
+      "voice": "af_heart",
+      "engine": "Voicebox Kokoro",
+      "generation": "ab98a2b9-ea7a-4b2f-9cc3-5dfcfa1955e7",
+      "start": 26.48,
+      "end": 41.5
+    },
+    {
+      "id": "design",
+      "text": "Think of trying two versions of a recipe. If you change everything, you won't know what mattered. Here, vary the salt, but match the tissue, soak time, temperature, volume, and blotting. Repeat it. Does the same pattern come back?",
+      "speaker": "Heart",
+      "voice": "af_heart",
+      "engine": "Voicebox Kokoro",
+      "generation": "ad19efb0-0d37-45ac-871c-de7829efe9f5",
+      "start": 41.5,
+      "end": 56.03
+    },
+    {
+      "id": "writing",
+      "text": "Now tell the story the evidence supports. Start with a claim about saltier water. Give a number you measured and cite the passage on turgor. Then explain how less water in those cells could make the leaf droop. What else at the creek might be worth testing?",
+      "speaker": "Heart",
+      "voice": "af_heart",
+      "engine": "Voicebox Kokoro",
+      "generation": "c9e42b5f-98cf-4e87-a710-05aad24feb57",
+      "start": 56.03,
+      "end": 71.28
+    }
+  ]
+}

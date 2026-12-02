@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "marsh-rescue",
+      "title": "Marsh Rescue",
+      "version": 1,
+      "standard": "SB1d",
+      "scope": "Osmosis and its contribution to plant-cell homeostasis",
+      "entry": "./marsh-rescue.html",
+      "status": "review"
+    },
+    {
+      "id": "pea-pod-mystery",
+      "title": "Pea Pod Mystery",
+      "version": 1,
+      "standard": "SB3b",
+      "scope": "Model single-trait inheritance and interpret a test cross",
+      "entry": "./pea-pod-mystery.html",
+      "status": "review"
+    }
+  ]
+}

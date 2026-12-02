@@ -1,0 +1,192 @@
+[
+  {
+    "id": "01-opening",
+    "file": "assets/production/01-marsh-rescue-cinematic.mp4",
+    "captions": "assets/production/01-marsh-rescue-cinematic.vtt",
+    "poster": "assets/production/01-marsh-rescue-poster.webp",
+    "title": "Marsh Rescue mission film",
+    "credit": "Coastal Georgia · A fictional field investigation",
+    "duration": 43.2,
+    "status": "Original Full HD animation with continuous water and leaf motion",
+    "voice": "Local Voicebox Kokoro Heart",
+    "revision": "story1"
+  },
+  {
+    "id": "02-microscope-lesson",
+    "file": "assets/production/02-follow-the-water-gemini.mp4",
+    "captions": "assets/production/02-follow-the-water-gemini.vtt",
+    "poster": "assets/production/02-follow-the-water-gemini-poster.webp",
+    "title": "Follow the water · Microscope film",
+    "credit": "Living red-onion microscopy · Water-movement overlay · Marsh reenactment",
+    "duration": 29.79,
+    "status": "1080p edit with continuous microscope footage and timed captions",
+    "voice": "Local Voicebox Kokoro Heart",
+    "revision": "story1"
+  },
+  {
+    "id": "cell-water-loss",
+    "file": "assets/production/cell-water-loss.mp4",
+    "captions": "assets/production/cell-water-loss.vtt",
+    "poster": "assets/production/cell-water-loss.webp",
+    "title": "Watch a cell lose water",
+    "credit": "Living red-onion microscopy · Water-movement overlay · Marsh reenactment",
+    "duration": 25.54,
+    "revision": "story1",
+    "status": "1080p edit with continuous microscope footage and timed captions",
+    "voice": "Local Voicebox Kokoro Heart"
+  },
+  {
+    "id": "03-weighing-demo",
+    "file": "assets/production/03-balance-full-hd.mp4",
+    "title": "Analytical balance in use",
+    "credit": "Equipment reference footage · Kleison Leopoldino",
+    "duration": 12,
+    "status": "real-motion Full HD reference footage with descriptive captions",
+    "voice": "silent"
+  },
+  {
+    "id": "04-fair-test-coach",
+    "file": "assets/production/04-fair-test-voicebox.mp4",
+    "captions": "assets/production/04-fair-test-voicebox.vtt",
+    "title": "Fair-test coaching",
+    "duration": 28.583,
+    "status": "Moving bench footage with simulated teaching evidence and Voicebox",
+    "voice": "Local Voicebox Kokoro Heart",
+    "revision": "story1",
+    "poster": "assets/production/04-fair-test-voicebox.webp"
+  },
+  {
+    "id": "05-evidence-recap",
+    "file": "assets/production/05-evidence-recap-voicebox.mp4",
+    "captions": "assets/production/05-evidence-recap-voicebox.vtt",
+    "title": "From the scale back to the marsh",
+    "duration": 29.0,
+    "status": "Bench footage, onion-cell time-lapse with motion model and marsh reenactment",
+    "voice": "Local Voicebox Kokoro Heart",
+    "revision": "marsh-return1",
+    "poster": "assets/production/05-evidence-recap-voicebox.webp"
+  },
+  {
+    "id": "flow-overview",
+    "title": "From marsh to lab · The investigation",
+    "file": "assets/production/flow-lab-overview.mp4",
+    "captions": "assets/production/flow-lab-overview.vtt",
+    "poster": "assets/production/flow-lab-overview.webp",
+    "duration": 73.292,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "Local Voicebox Kokoro Heart",
+    "revision": "story1"
+  },
+  {
+    "id": "flow-bench",
+    "title": "Students set up at the bench",
+    "file": "assets/production/flow-lab-bench.mp4",
+    "captions": "assets/production/flow-lab-bench.vtt",
+    "poster": "assets/production/flow-lab-bench.webp",
+    "duration": 9.25,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-samples",
+    "title": "Set out the treatment cups",
+    "file": "assets/production/flow-lab-samples.mp4",
+    "captions": "assets/production/flow-lab-samples.vtt",
+    "poster": "assets/production/flow-lab-samples.webp",
+    "duration": 9.042,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-zero",
+    "title": "Zero the balance and weigh a piece",
+    "file": "assets/production/flow-lab-zero.mp4",
+    "captions": "assets/production/flow-lab-zero.vtt",
+    "poster": "assets/production/flow-lab-zero.webp",
+    "duration": 9.125,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-soak",
+    "title": "Place the tissue in solution",
+    "file": "assets/production/flow-lab-soak.mp4",
+    "captions": "assets/production/flow-lab-soak.vtt",
+    "poster": "assets/production/flow-lab-soak.webp",
+    "duration": 9.5,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-two-cup",
+    "title": "Watch the matched two-cup soak",
+    "file": "assets/production/flow-lab-two-cup.mp4",
+    "captions": "assets/production/flow-lab-two-cup.vtt",
+    "poster": "assets/production/flow-lab-two-cup.webp",
+    "revision": "vision1",
+    "duration": 7.917,
+    "credit": "Illustrative Google Flow footage with labels added after filming",
+    "status": "1080p upscaled delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-blot",
+    "title": "Blot gently",
+    "file": "assets/production/flow-lab-blot.mp4",
+    "captions": "assets/production/flow-lab-blot.vtt",
+    "poster": "assets/production/flow-lab-blot.webp",
+    "duration": 8.417,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-reweigh",
+    "title": "Reweigh the tissue",
+    "file": "assets/production/flow-lab-reweigh.mp4",
+    "captions": "assets/production/flow-lab-reweigh.vtt",
+    "poster": "assets/production/flow-lab-reweigh.webp",
+    "duration": 8.25,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-notebook",
+    "title": "Compare readings in the notebook",
+    "file": "assets/production/flow-lab-notebook.mp4",
+    "captions": "assets/production/flow-lab-notebook.vtt",
+    "poster": "assets/production/flow-lab-notebook.webp",
+    "duration": 9.0,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-field",
+    "title": "Observe the wilted marsh grass",
+    "file": "assets/production/flow-lab-field.mp4",
+    "captions": "assets/production/flow-lab-field.vtt",
+    "poster": "assets/production/flow-lab-field.webp",
+    "duration": 10.708,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  },
+  {
+    "id": "flow-redfish",
+    "title": "Red drum foraging in the marsh",
+    "file": "assets/production/flow-lab-redfish.mp4",
+    "captions": "assets/production/flow-lab-redfish.vtt",
+    "poster": "assets/production/flow-lab-redfish.webp",
+    "duration": 8.5,
+    "credit": "Gemini-generated illustrative footage",
+    "status": "1080p delivery from 720p Flow footage",
+    "voice": "silent"
+  }
+]

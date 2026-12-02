@@ -1,0 +1,33 @@
+{
+  "id": "marsh-rescue-illustrative-v1",
+  "status": "draft teaching model awaiting teacher review",
+  "initialMassGrams": 5.0,
+  "durationMinutes": 30,
+  "temperatureCelsius": 22,
+  "treatments": [
+    {
+      "saltPercent": 0,
+      "massChangePercent": 8
+    },
+    {
+      "saltPercent": 1,
+      "massChangePercent": 0
+    },
+    {
+      "saltPercent": 3,
+      "massChangePercent": -9
+    }
+  ],
+  "interpolation": "linear within modeled range",
+  "extrapolation": false,
+  "confoundFlags": [
+    "unequal_duration_across_treatments",
+    "different_tissue_across_treatments",
+    "different_temperature_across_treatments",
+    "different_blotting_across_treatments"
+  ],
+  "limits": "Illustrative matched plant tissue results. No species calibration or claim of actual field data.",
+  "domainFlags": [
+    "shared_duration_outside_validated_model"
+  ]
+}

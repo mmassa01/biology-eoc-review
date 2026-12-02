@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "status": "draft original instructional content awaiting teacher review",
+  "guided": {
+    "sourceId": "water-support-v2",
+    "version": 2,
+    "title": "Why did the marsh grass wilt?",
+    "author": "Biology EOC Field Guide",
+    "sections": [
+      {"start": "s1", "title": "A clue from the creek"},
+      {"start": "s4", "title": "What happens inside the leaf"},
+      {"start": "s9", "title": "What the test can tell us"}
+    ],
+    "sentences": [
+      {"id": "s1", "text": "After the tide ebbed, the field team found a young marsh grass plant with drooping blades, even though the mud around its roots was still wet."},
+      {"id": "s2", "text": "The team wondered whether a change in salt concentration could affect how much water the plant tissues held."},
+      {"id": "s3", "text": "In a simulated test, two matched tissue samples soaked for the same time, and both were blotted the same way before the final weighing."},
+      {"id": "s4", "text": "Inside a leaf cell, a flexible membrane surrounds the cell contents, and a rigid wall sits outside the membrane."},
+      {"id": "s5", "text": "The central vacuole holds water, and the pressure of the cell contents pushing against the wall is called turgor."},
+      {"id": "s6", "text": "Water can cross the membrane in both directions, even when more crosses one way than the other."},
+      {"id": "s7", "text": "When more water enters than leaves, the vacuole can fill and turgor can increase, helping the leaf stay firm."},
+      {"id": "s8", "text": "When more water leaves than enters, the vacuole can shrink and turgor can fall, even as the cell wall keeps its shape."},
+      {"id": "s9", "text": "If turgor drops in many leaf cells, the tissue loses some support, and the blades may droop."},
+      {"id": "s10", "text": "A change in tissue mass can be evidence of net water movement, but the balance measures mass rather than cell pressure."},
+      {"id": "s11", "text": "The test helps explain how saltier water could contribute to wilting, while other conditions in the marsh could also affect the plant."}
+    ],
+    "acceptedEvidenceByClaim": {
+      "water_loss_reduces_turgor": ["s8"],
+      "reduced_turgor_can_contribute_to_wilting": ["s9"]
+    },
+    "readingQuestions": [
+      {
+        "prompt": "Why did the team blot both samples the same way before weighing?",
+        "options": [
+          "To make sure the samples ended at the same mass.",
+          "To reduce differences caused by liquid clinging to the outside.",
+          "To stop water from moving across cell membranes."
+        ],
+        "key": 1,
+        "explanation": "The same blotting procedure makes surface liquid less likely to skew the comparison between tissue samples."
+      },
+      {
+        "prompt": "What conclusion does this simulated test support about the marsh?",
+        "options": [
+          "Saltier water could contribute to wilting. Other field conditions could also matter.",
+          "Saltier water caused every plant near the creek to wilt.",
+          "The balance showed how much turgor fell inside each cell."
+        ],
+        "key": 0,
+        "explanation": "The test supports one possible explanation. The balance measures tissue mass, and the field plant experienced other conditions."
+      }
+    ]
+  },
+  "fresh": {
+    "sourceId": "water-support-practice-v2",
+    "version": 2,
+    "author": "Biology EOC Field Guide",
+    "title": "A leaf sample loses firmness",
+    "sections": [
+      {"start": "s1", "title": "From the field notebook"},
+      {"start": "s4", "title": "A closer look at support"}
+    ],
+    "sentences": [
+      {"id": "s1", "text": "The team set up a new simulated test with a thin strip of leaf tissue."},
+      {"id": "s2", "text": "They weighed it before soaking, then blotted the strip and weighed it again after treatment."},
+      {"id": "s3", "text": "The strip was lighter after soaking and bent more easily when lifted from the tray."},
+      {"id": "s4", "text": "A plant cell membrane separates the cell contents from their surroundings, while a firm wall supports the cell from outside."},
+      {"id": "s5", "text": "As water leaves the cell, the vacuole can shrink and pressure inside the cell can fall."},
+      {"id": "s6", "text": "Pressure against the wall helps support soft leaf tissue, so a drop in pressure across many cells can make the strip less firm."},
+      {"id": "s7", "text": "The mass reading tells the team what changed in the whole strip, while the cell explanation describes how the change might affect the leaf."}
+    ],
+    "components": {
+      "claim": {
+        "options": ["Water left the tissue and may have reduced its support.", "The tissue took up water.", "A mass change proves the tissue wall broke."],
+        "key": 0
+      },
+      "measurement": {"options": ["3.00 g to 3.00 g", "2.76 g to 3.00 g", "3.00 g to 2.76 g"], "key": 2},
+      "citation": {"acceptedSentenceIds": ["s5"]},
+      "reasoning": {
+        "options": ["The cell wall must have gotten thinner.", "Mass loss is consistent with water loss, which can reduce vacuole volume and pressure.", "Water stopped moving in either direction."],
+        "key": 1
+      }
+    }
+  },
+  "revisitForms": [
+    {
+      "sourceId": "marsh-revisit-loss-v1",
+      "version": 1,
+      "author": "Biology EOC Field Guide",
+      "title": "A soft leaf at the field station",
+      "sections": [{"start": "s1", "title": "The bench observation"}, {"start": "s4", "title": "Inside the leaf"}],
+      "sentences": [
+        {"id": "s1", "text": "At the field station, two strips cut from the same leaf started firm."},
+        {"id": "s2", "text": "The team blotted each strip the same way so surface drops would affect the weighings as little as possible."},
+        {"id": "s3", "text": "One strip lost mass after treatment and bent more easily when lifted."},
+        {"id": "s4", "text": "The membrane lets water cross, while the rigid wall helps the cell keep its outline."},
+        {"id": "s5", "text": "When water leaves the cell, the vacuole can shrink and pressure against the wall can drop."},
+        {"id": "s6", "text": "Lower pressure in many cells can reduce support, and several conditions can make field leaves droop."}
+      ],
+      "measuredEvidence": {"before": 4.6, "after": 4.23},
+      "prompt": "Use the strip’s mass change to explain how water loss could affect pressure inside its cells.",
+      "citationCue": "cite-citation-pressure",
+      "components": {
+        "claim": {"options": ["The treatment made every leaf in the marsh droop.", "Water loss could have lowered cell pressure.", "The balance proves the cell wall dissolved."], "key": 1},
+        "measurement": {"options": ["4.23 g to 4.60 g", "4.60 g to 4.60 g", "4.60 g to 4.23 g"], "key": 2},
+        "citation": {"acceptedSentenceIds": ["s5"]},
+        "reasoning": {"options": ["The lost mass is consistent with water leaving. When the vacuole loses water, pressure can fall.", "The lost mass proves the rigid wall dissolved.", "The lower final mass proves water stopped crossing."], "key": 0}
+      }
+    },
+    {
+      "sourceId": "marsh-revisit-gain-v1",
+      "version": 1,
+      "author": "Biology EOC Field Guide",
+      "title": "A second strip regains support",
+      "sections": [{"start": "s1", "title": "A second weigh-in"}, {"start": "s4", "title": "An explanation for the change"}],
+      "sentences": [
+        {"id": "s1", "text": "A second team put a soft strip of leaf tissue in fresh water for a short soak."},
+        {"id": "s2", "text": "The team used the same blotting procedure at each weigh-in to keep surface drops from changing the comparison."},
+        {"id": "s3", "text": "The strip felt firmer and had more mass after treatment. A balance measures the entire strip rather than pressure inside a cell."},
+        {"id": "s4", "text": "The central vacuole holds much of the water inside a plant cell."},
+        {"id": "s5", "text": "When water enters a cell, the vacuole can fill and the pressure against the wall can rise."},
+        {"id": "s6", "text": "That pressure helps support a leaf, but this test cannot show what caused every change in the marsh."}
+      ],
+      "measuredEvidence": {"before": 3.8, "after": 4.1},
+      "prompt": "Use the strip’s mass change to explain how water entry might have affected support.",
+      "citationCue": "cite-citation-uptake",
+      "components": {
+        "claim": {"options": ["Water uptake could have increased support.", "The mass increase proves the wall dissolved.", "Water stopped crossing the membrane."], "key": 0},
+        "measurement": {"options": ["4.10 g to 3.80 g", "3.80 g to 4.10 g", "The tissue felt firmer."], "key": 1},
+        "citation": {"acceptedSentenceIds": ["s5"]},
+        "reasoning": {"options": ["The balance measured turgor directly.", "A higher mass proves every cell gained the same amount of water.", "The mass gain is consistent with water entering, which can fill the vacuole and increase pressure."], "key": 2}
+      }
+    }
+  ],
+  "independentForms": [
+    {
+      "form": "A",
+      "sourceId": "support-a-v1",
+      "title": "Plant cells and support A",
+      "author": "Biology EOC Field Guide",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The central vacuole helps maintain pressure within a plant cell."
+        },
+        {
+          "id": "s2",
+          "text": "Loss of water can reduce vacuole volume and the pressure of the cell contents against the wall."
+        },
+        {
+          "id": "s3",
+          "text": "Reduced pressure can lessen support for soft plant tissues."
+        },
+        {
+          "id": "s4",
+          "text": "A plant cell wall can retain its outline while the cell contents lose water."
+        }
+      ],
+      "measuredEvidence": {
+        "before": 4.0,
+        "after": 3.68,
+        "units": "g"
+      },
+      "prompt": "Build an explanation of how the observed mass loss could affect support in this plant tissue. Cite the sentence that directly connects water loss to cell pressure.",
+      "components": {
+        "claim": {
+          "options": [
+            "Water loss could reduce support.",
+            "Water loss proves the wall dissolved.",
+            "The sample gained mass."
+          ],
+          "key": 0
+        },
+        "measurement": {
+          "options": [
+            "4.00 g to 3.68 g",
+            "3.68 g to 4.00 g",
+            "No change in mass"
+          ],
+          "key": 0
+        },
+        "citation": {
+          "acceptedSentenceIds": [
+            "s2"
+          ]
+        },
+        "reasoning": {
+          "options": [
+            "Mass loss is consistent with water loss, which can lower turgor and reduce support.",
+            "Mass loss proves water stopped moving.",
+            "Turgor is unrelated to water balance."
+          ],
+          "key": 0
+        }
+      },
+      "componentPoints": 4,
+      "exitItemPoints": 1,
+      "exitAwardRule": "all four components correct",
+      "teacherReviewRequired": true
+    },
+    {
+      "form": "B",
+      "sourceId": "support-b-v1",
+      "title": "Plant cells and support B",
+      "author": "Biology EOC Field Guide",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Water balance influences how firmly plant cell contents press against the wall."
+        },
+        {
+          "id": "s2",
+          "text": "When water leaves the cell, the vacuole can become smaller and turgor can decrease."
+        },
+        {
+          "id": "s3",
+          "text": "Lower turgor can contribute to a plant losing firmness."
+        },
+        {
+          "id": "s4",
+          "text": "The wall and membrane are distinct structures."
+        }
+      ],
+      "measuredEvidence": {
+        "before": 6.0,
+        "after": 5.52,
+        "units": "g"
+      },
+      "prompt": "Build an explanation of how the observed mass loss could affect support in this plant tissue. Cite the sentence that directly connects water loss to cell pressure.",
+      "components": {
+        "claim": {
+          "options": [
+            "Water loss could reduce support.",
+            "Water loss proves the wall dissolved.",
+            "The sample gained mass."
+          ],
+          "key": 0
+        },
+        "measurement": {
+          "options": [
+            "6.00 g to 5.52 g",
+            "5.52 g to 6.00 g",
+            "No change in mass"
+          ],
+          "key": 0
+        },
+        "citation": {
+          "acceptedSentenceIds": [
+            "s2"
+          ]
+        },
+        "reasoning": {
+          "options": [
+            "Mass loss is consistent with water loss, which can lower turgor and reduce support.",
+            "Mass loss proves water stopped moving.",
+            "Turgor is unrelated to water balance."
+          ],
+          "key": 0
+        }
+      },
+      "componentPoints": 4,
+      "exitItemPoints": 1,
+      "exitAwardRule": "all four components correct",
+      "teacherReviewRequired": true
+    }
+  ]
+}
